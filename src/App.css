@@ -1,0 +1,11 @@
+.card-follow{
+    border: 2px solid green;
+    box-shadow: 0 0 10px green;
+}
+.card{
+ 
+  padding: 15px;
+  border: 2px solid gray;
+  border-radius: 10px;
+  text-align: center;
+}
